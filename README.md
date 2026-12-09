@@ -28,7 +28,7 @@ This project showcases modern AI engineering practices including, Multi-agent or
 
 ### ETL Agent
 
-- API data extraction (JSON to structured formats)
+- API data extraction 
 - Data transformation using Pandas
 - Multi-format support (CSV, JSON, Parquet)
 - Dynamic code generation based on user requirements
@@ -61,7 +61,6 @@ This project showcases modern AI engineering practices including, Multi-agent or
 |---------|---------|
 | `langchain` | Core LLM framework |
 | `langgraph` | Multi-agent orchestration |
-| `langchain-anthropic` | Claude AI integration |
 | `langchain-openai` | OpenAI integration |
 | `pandas` | Data processing |
 | `psycopg2` | PostgreSQL driver |
@@ -71,7 +70,6 @@ This project showcases modern AI engineering practices including, Multi-agent or
 ## This installs:
 - langchain: Core LLM framework
 - langgraph: Multi-agent orchestration
-- langchain-anthropic: Claude AI integration
 - langchain-openai: OpenAI integration
 - pandas: Data processing
 - psycopg2: PostgreSQL driver
