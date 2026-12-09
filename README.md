@@ -6,6 +6,15 @@ This project showcases modern AI engineering practices including, Multi-agent or
 
 ## Features
 
+### Data Agent 
+
+- Receives natural language user queries
+- Classifies queries as either SQL or ETL operations
+- Routes queries to appropriate sub-agents
+- Aggregates results and returns to user
+
+<img width="556" height="502" alt="image" src="https://github.com/user-attachments/assets/35bd13dd-b032-4085-8d81-18a83394e0b6" />
+
 ### SQL Analysis Agent
 
 - Natural language to SQL query conversion
@@ -14,6 +23,9 @@ This project showcases modern AI engineering practices including, Multi-agent or
 - Query execution on a PostgreSQL database
 - Intelligent query refinement
 
+<img width="519" height="875" alt="image" src="https://github.com/user-attachments/assets/52015393-6cb1-46db-84e2-aa60ea1761dc" />
+  
+
 ### ETL Agent
 
 - API data extraction (JSON to structured formats)
@@ -21,6 +33,8 @@ This project showcases modern AI engineering practices including, Multi-agent or
 - Multi-format support (CSV, JSON, Parquet)
 - Dynamic code generation based on user requirements
 - Safe code execution
+
+<img width="483" height="502" alt="image" src="https://github.com/user-attachments/assets/dc2d176f-4927-4a9d-8a26-efe3fb116639" />
 
 ### Multi-LLM Support
 
